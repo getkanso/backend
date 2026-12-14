@@ -1,0 +1,27 @@
+{
+  "name": "@kanso/backend",
+  "version": "0.0.1",
+  "description": "Backend for Kanso, an open-source, self-hosted communication platform",
+  "keywords": [
+    "kanso",
+    "backend",
+    "self-hosted",
+    "communication"
+  ],
+  "homepage": "https://github.com/getkanso/backend#readme",
+  "bugs": {
+    "url": "https://github.com/getkanso/backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getkanso/backend.git"
+  },
+  "license": "ISC",
+  "author": "Kanso Contributors",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true
+}
