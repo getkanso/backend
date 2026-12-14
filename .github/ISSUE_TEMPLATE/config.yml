@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Discord Community
+    url: https://discord.gg/e3nUQTYvT8
+    about: General questions, conversations and documentation improvements.
+
+  - name: GitHub Discussions
+    url: https://github.com/orgs/getkanso/discussions
+    about: General ideas and community discussions.
+
+  - name: Contribution Guidelines
+    url: https://github.com/getkanso/.github/blob/main/CONTRIBUTING.md
+    about: Read our contribution guidelines before contributing.

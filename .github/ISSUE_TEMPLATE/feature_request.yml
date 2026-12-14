@@ -1,0 +1,40 @@
+name: Feature Request
+description: Propose a new feature for Kanso Backend
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please write this issue in your own words. AI may only be used for grammar, spelling or translation.
+
+        Do not start implementing the feature until the proposal has been properly discussed and agreed upon.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Potential impact
+      description: Consider performance, resource consumption, privacy, security and complexity.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information

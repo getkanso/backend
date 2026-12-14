@@ -1,0 +1,57 @@
+name: Bug Report
+description: Report a bug in Kanso Backend
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please write this issue in your own words. AI may only be used for grammar, spelling or translation.
+
+        Do not open a pull request until the issue has been properly discussed and a solution has been agreed upon.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe the bug
+      description: Provide a brief overview of the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What currently happens?
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What should happen instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: |
+        Kanso version:
+        Operating system:
+        Node.js version:
+        MongoDB version:
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Relevant logs, screenshots, recordings or findings. Remove sensitive information before sharing.

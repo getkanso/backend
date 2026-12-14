@@ -1,0 +1,43 @@
+name: Technical Improvement
+description: Propose an improvement to the existing backend
+labels: ["improvement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please write this issue in your own words. AI may only be used for grammar, spelling or translation.
+
+        Do not open a pull request until the proposed improvement has been properly discussed and agreed upon.
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current implementation
+      description: Explain your understanding of the existing implementation.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What can be improved and why?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+
+  - type: textarea
+    id: tradeoffs
+    attributes:
+      label: Potential trade-offs
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Measurements, experiments or findings, if available.
