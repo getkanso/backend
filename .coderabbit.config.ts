@@ -1,7 +1,7 @@
 import { defineConfig, type CodeRabbitConfigV3 } from "@coderabbitai/config";
 
 const trustedUsers = ["Rohit3523"];
-const trustedTeams = ["getkanso/backend-maintainers"];
+const trustedTeams = ["getkanso/team"];
 
 export default defineConfig((ctx): CodeRabbitConfigV3 => {
   const pr = ctx.pr;
