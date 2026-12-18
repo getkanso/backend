@@ -72,9 +72,11 @@ export default defineConfig((ctx): CodeRabbitConfigV3 => {
 
       auto_review: {
         enabled: !isDraft || isInternal,
-        incremental_review: true,
-        pause_after_reviewed_commits: 5,
-        drafts: isInternal,
+        //temp change, make it isInternal once we get ratelimit increase in coderabbit
+        incremental_review: false,
+        pause_after_reviewed_commits: 0,
+        //temp change, make it isInternal once we get ratelimit increase in coderabbit
+        drafts: false,
       },
 
       output: {
