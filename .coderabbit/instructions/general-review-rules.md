@@ -74,4 +74,4 @@ Kanso is an open-source, lightweight, privacy-first communication platform.
 - Summarize performance, security, scalability, required fixes, and remaining validation.
 - If no meaningful issues exist, state that clearly.
 
-Kanso should achieve better results with fewer resources while remaining secure, reliable, and maintainable. 
+Kanso should achieve better results with fewer resources while remaining secure, reliable, and maintainable.
